@@ -1,0 +1,4 @@
+BOT_TOKEN=твой_токен_от_BotFather
+AIRTABLE_API_KEY=твой_api_ключ_airtable
+AIRTABLE_BASE_ID=твой_base_id_airtable
+AIRTABLE_TABLE_NAME=твое_имя_таблицы

@@ -1,0 +1,41 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+*.pid
+*.csv
+
+# --- Virtual env ---
+venv/
+env/
+.venv/
+
+# --- Environment variables ---
+.env
+
+# --- OS / IDE files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Backup / temp files ---
+*.bak
+*.swp
+*.tmp
+*~
+
+# --- PDF, media and local files ---
+method.pdf
+*.zip
+*.rar
+
+# --- Jupyter / notebooks ---
+.ipynb_checkpoints/
+
+# --- Airtable cache (если появится) ---
+airtable_cache.json
